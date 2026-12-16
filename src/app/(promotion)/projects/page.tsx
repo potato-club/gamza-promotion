@@ -3,14 +3,15 @@ import { getProjectList, ProjectListResponse } from "@/domains/promotion";
 import { Badge } from "@/shared/ui/badge";
 import { Card, CardContent } from "@/shared/ui/card";
 import Image from "next/image";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import Link from "next/link";
 // 👈 useState, useEffect 훅을 사용하지 않으므로 임포트에서 제거합니다.
 
 // 👈 컴포넌트 함수를 'async'로 선언합니다.
 export default async function ProjectsPage() {
-  // 실패 시 null로 폴백한다. 프리렌더가 throw하면 빌드 전체가 실패하므로
-  // 백엔드가 죽어도 배포는 통과시킨다. fetch의 revalidate(60초)가 살아 있어
-  // 백엔드가 복구되면 재배포 없이 목록이 다시 채워진다.
+  // 빌드 중 실패만 null로 폴백한다(프리렌더가 throw하면 배포 전체가 실패하므로).
+  // 런타임 ISR 재생성 실패는 throw해서 실패 화면이 캐시되지 않게 한다:
+  // Next.js가 마지막 정상 페이지를 계속 내보내고 다음 요청에서 재시도한다.
   // null(요청 실패)과 빈 배열(프로젝트가 실제로 없음)은 다른 화면으로 구분한다.
   const projects: ProjectListResponse[] | null = await getProjectList({
     page: 0,
@@ -19,6 +20,7 @@ export default async function ProjectsPage() {
     .then(response => response.data)
     .catch(error => {
       console.error("프로젝트 목록 조회 실패:", error);
+      if (process.env.NEXT_PHASE !== PHASE_PRODUCTION_BUILD) throw error;
       return null;
     });
 
