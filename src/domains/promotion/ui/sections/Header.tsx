@@ -49,7 +49,7 @@ export function Header() {
           </nav>
 
           {/* Mobile Apply Button - Right aligned */}
-          <ApplyButton size="md" className="shrink-0" />
+          <ApplyButton label="11기 모집 예정" disabled size="md" className="shrink-0" />
         </div>
 
         {/* Desktop Layout - justify-end로 우측 정렬 유지 */}
@@ -89,7 +89,7 @@ export function Header() {
                 결과 확인
               </Link>
             </nav>
-            <ApplyButton size="md" className="shrink-0" />
+            <ApplyButton label="11기 모집 예정" disabled size="md" className="shrink-0" />
           </div>
         </div>
       </div>
