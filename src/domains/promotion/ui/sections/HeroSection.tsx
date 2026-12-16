@@ -42,10 +42,7 @@ export function HeroSection() {
           {DESCRIPTION_TEXT}
         </p>
         <div className="flex justify-center md:justify-start">
-          <ApplyButton
-            label="11기 알림받기"
-            href="https://docs.google.com/forms/d/1P7LHhvtTi2qGAHS2pGTM1bT9_9DtakId1MfYmi-N6zQ/viewform?edit_requested=true"
-          />
+          <ApplyButton label="11기 모집 예정" disabled />
         </div>
       </div>
     </section>
