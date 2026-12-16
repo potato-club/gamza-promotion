@@ -12,44 +12,6 @@ export function ProjectResultsSection() {
           {PROJECT_RESULTS_CONSTANTS.SECTION_TITLE}
         </h2>
 
-        {/* <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 mb-11">
-          {mainProjects.map((project, index) => (
-            <Card
-              key={index}
-              className="relative overflow-hidden transition-all duration-300 hover:bg-gray-800/80 backdrop-blur-sm rounded-xl"
-              style={{
-                background: '#272C2F',
-                border: '1px solid transparent',
-                backgroundImage: `
-                  linear-gradient(#272C2F, #272C2F),
-                  linear-gradient(315deg, 
-                  rgba(128, 128, 128, 0.6) 0%, 
-                  rgba(128, 128, 128, 0.7) 50%,
-                  rgba(248, 250, 251, 0.7) 100%
-                )
-                `,
-                backgroundOrigin: 'border-box',
-                backgroundClip: 'padding-box, border-box'
-              }}
-            >
-              <CardContent className="p-0">
-                <div className="aspect-video bg-gray-900/50">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    width={400}
-                    height={250}
-                    className="w-full h-full object-cover opacity-70"
-                  />
-                </div>
-                <div className="p-5">
-                  <h3 className="font-semibold text-lg text-white mb-2">{project.title}</h3>
-                  <p className="text-gray-400 text-sm">{project.description}</p>
-                </div>
-              </CardContent>
-            </Card>
-          ))}
-        </div> */}
       </div>
 
       {/* Marquee가 화면 전체 폭으로 표시되도록 컨테이너 밖으로 분리 */}

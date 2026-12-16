@@ -15,8 +15,6 @@ export async function getLookup(
   const data = await apiClient
     .post("api/admissions/lookup", {
       json: request,
-      // 필요에 따라 캐시 옵션 추가
-      // next: { revalidate: 3600 },
     })
     .json<ResponseDtoLookupResponse>();
 

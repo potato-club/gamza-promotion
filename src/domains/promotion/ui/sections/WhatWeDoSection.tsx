@@ -26,39 +26,6 @@ export function WhatWeDoSection() {
   };
   return (
     <section className="py-32 sm:py-56 relative overflow-hidden">
-      {/* Floating decorative icons */}
-      {/* <div className="absolute top-80 left-72 w-20 h-20 animate-float hidden md:block">
-        <Image
-          src="/icons/WhatWedoIcon1.png"
-          alt="Decorative icon 1"
-          width={200}
-          height={200}
-        />
-      </div>
-      <div className="absolute top-80 right-2 w-64 h-14  animate-float-delayed hidden md:block">
-        <Image
-          src="/icons/WhatWedoIcon2.svg"
-          alt="Decorative icon 2"
-          width={160}
-          height={200}
-        />
-      </div>
-      <div className="absolute bottom-80 left-28 w-64 h-12 animate-float-slow hidden md:block">
-        <Image
-          src="/icons/WhatWedoIcon3.svg"
-          alt="Decorative icon 3"
-          width={180}
-          height={200}
-        />
-      </div>
-      <div className="absolute bottom-36 right-52 w-24 h-24 animate-float hidden md:block">
-        <Image
-          src="/icons/WhatWedoIcon4.png"
-          alt="Decorative icon 4"
-          width={200}
-          height={200}
-        />
-      </div> */}
 
       <div className="mx-auto max-w-6xl px-5 lg:px-7">
         <h2 className="text-center text-3xl font-bold tracking-tight text-white sm:text-4xl mb-20">
