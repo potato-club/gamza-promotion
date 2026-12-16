@@ -6,9 +6,9 @@ export const STATISTICS_CONSTANTS = {
 
   // Statistics data
   STATS: [
-    { number: 6, suffix: "년", label: "운영 기간" },
-    { number: 10, suffix: "기", label: "현재 기수" },
-    { number: 62, suffix: "명", label: "활동 인원" },
-    { number: 30, suffix: "+", label: "프로젝트 수" },
+    { number: 5, suffix: "년", label: "운영 기간" },
+    { number: 11, suffix: "기", label: "현재 기수" },
+    { number: 64, suffix: "명", label: "총 활동 인원" },
+    { number: 35, suffix: "+", label: "프로젝트 수" },
   ],
 } as const;

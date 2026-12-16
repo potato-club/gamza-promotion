@@ -18,7 +18,7 @@ export function Footer() {
           <Link href="https://github.com/potato-club" aria-label="Github" className="text-gray-400 hover:text-white transition-colors">
             <Image src="/icons/githubIcon.svg" alt="Github" width={24} height={24} />
           </Link>
-          <p className="text-sm text-gray-700">© 2025 GAMZA. All Rights Reserved.</p>
+          <p className="text-sm text-gray-700">© 2026 GAMZA. All Rights Reserved.</p>
         </div>
         <div className="flex items-center justify-center gap-10 md:items-start md:mt-4">
           <Link
