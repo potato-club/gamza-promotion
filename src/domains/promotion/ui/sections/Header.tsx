@@ -31,7 +31,7 @@ export function Header() {
               프로젝트
             </Link>
             <Link
-              href="https://app.gamza.site/"
+              href="https://app.gamza.xyz/"
               className={`hover:text-white transition-colors text-sm px-2 py-2 rounded-md min-h-[44px] flex items-center whitespace-nowrap ${
                 pathname === "/blog" ? "text-[#F8FAFB]" : "text-gray-500"
               }`}
@@ -73,7 +73,7 @@ export function Header() {
                 프로젝트
               </Link>
               <Link
-                href="https://app.gamza.site/"
+                href="https://app.gamza.xyz/"
                 className={`hover:text-white transition-colors text-sm px-2 py-1 rounded-md ${
                   pathname === "/blog" ? "text-[#F8FAFB]" : "text-gray-500"
                 }`}

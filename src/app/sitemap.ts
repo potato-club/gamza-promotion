@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://www.gamza.site";
+const BASE_URL = "https://gamza.xyz";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

@@ -156,7 +156,7 @@ pnpm start
 ## 🚀 배포
 
 ### Vercel 
-[감자 동아리 홍보 사이트 바로가기](https://www.gamzatech.site/)
+[감자 동아리 홍보 사이트 바로가기](https://gamza.xyz/)
 
 
 ## 👥 개발팀

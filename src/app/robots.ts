@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: "/test-header",
     },
-    sitemap: "https://www.gamza.site/sitemap.xml",
+    sitemap: "https://gamza.xyz/sitemap.xml",
   };
 }
