@@ -11,6 +11,7 @@ import {
 } from "@/shared/ui/form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import Image from "next/image";
+import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
 import type { UserFormData } from "../model/types";
@@ -109,6 +110,12 @@ export default function ResultForm({
               >
                 {isLoading ? "조회중..." : "결과 확인하기"}
               </Button>
+              <Link
+                href="/result/preview"
+                className="block text-center text-sm text-[#848C95] underline"
+              >
+                결과 화면 미리보기
+              </Link>
             </form>
           </Form>
         </div>

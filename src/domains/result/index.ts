@@ -24,3 +24,4 @@ export { default as ResultFail } from "./ui/ResultFail";
 export { default as ResultForm } from "./ui/ResultForm";
 export { default as ResultFormClient } from "./ui/ResultFormClient";
 export { default as ResultPass } from "./ui/ResultPass";
+export { default as ResultPreview } from "./ui/ResultPreview";
